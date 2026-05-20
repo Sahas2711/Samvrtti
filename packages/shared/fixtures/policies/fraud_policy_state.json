@@ -1,0 +1,36 @@
+{
+  "policies": [
+    {
+      "id": "policy_fraud_monitoring_v3",
+      "name": "Fraud Monitoring Policy",
+      "version": "v3",
+      "owner_department": "Risk Management",
+      "current_threshold_inr_crore": 5,
+      "status": "active",
+      "excerpt": "Fraudulent transactions above INR 5 crore must be escalated to RBI before end of day."
+    },
+    {
+      "id": "policy_branch_training_v2",
+      "name": "Branch Fraud Response Training SOP",
+      "version": "v2",
+      "owner_department": "Retail Banking Operations",
+      "status": "active",
+      "excerpt": "Regional offices coordinate quarterly fraud response workshops."
+    }
+  ],
+  "systems": [
+    {
+      "id": "system_swift_ops",
+      "name": "SWIFT Operations Console",
+      "owner_department": "IT & Cybersecurity",
+      "current_threshold_inr_crore": 5
+    },
+    {
+      "id": "system_rtgs_monitor",
+      "name": "RTGS/NEFT Monitoring Service",
+      "owner_department": "IT & Cybersecurity",
+      "current_threshold_inr_crore": 1
+    }
+  ]
+}
+

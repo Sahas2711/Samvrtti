@@ -1,0 +1,11 @@
+.next
+node_modules
+__pycache__
+.pytest_cache
+.venv
+dist
+build
+*.pyc
+demo_output
+apps/api/.data
+.env

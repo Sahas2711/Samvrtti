@@ -1,0 +1,47 @@
+{
+  "id": "doc_rbi_2026_67_fmrd_45",
+  "title": "RBI/2026-67/FMRD/45 - Real-Time Reporting of Fraudulent Transactions",
+  "doc_type": "master_circular",
+  "issued_at": "2026-05-20T23:30:00Z",
+  "source": "RBI Demo Feed",
+  "summary": "Tightens fraud reporting timelines and lowers the threshold for rapid reporting.",
+  "document_text": "1. All scheduled commercial banks shall report all fraudulent digital transactions exceeding INR 1 crore to the Reserve Bank of India within 4 hours of detection.\n\n2. Banks shall update their Fraud Monitoring Policy and operating procedures within 7 calendar days of issuance of this circular.\n\n3. Banks shall ensure that SWIFT Operations, RTGS/NEFT Operations, and Core Banking monitoring teams are aligned with the revised threshold and reporting workflow.\n\n4. Every regional office shall conduct targeted training for branch operations staff handling high-value transactions within 15 days.\n\n5. Existing circular RBI/2024-25/FMRD/12 permitting a reporting threshold of INR 5 crore for same-day submission stands amended to INR 1 crore with immediate effect.\n\n6. Banks shall preserve audit evidence of fraud alerts, approvals, escalations, and reporting submissions for no less than 8 years.\n\n7. Banks should implement suitable technical and process controls to prevent delay in reporting suspicious transactions.",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "heading": "Rapid reporting",
+      "text": "All scheduled commercial banks shall report all fraudulent digital transactions exceeding INR 1 crore to the Reserve Bank of India within 4 hours of detection."
+    },
+    {
+      "id": "p2",
+      "heading": "Policy update",
+      "text": "Banks shall update their Fraud Monitoring Policy and operating procedures within 7 calendar days of issuance of this circular."
+    },
+    {
+      "id": "p3",
+      "heading": "Operational alignment",
+      "text": "Banks shall ensure that SWIFT Operations, RTGS/NEFT Operations, and Core Banking monitoring teams are aligned with the revised threshold and reporting workflow."
+    },
+    {
+      "id": "p4",
+      "heading": "Training",
+      "text": "Every regional office shall conduct targeted training for branch operations staff handling high-value transactions within 15 days."
+    },
+    {
+      "id": "p5",
+      "heading": "Amendment",
+      "text": "Existing circular RBI/2024-25/FMRD/12 permitting a reporting threshold of INR 5 crore for same-day submission stands amended to INR 1 crore with immediate effect."
+    },
+    {
+      "id": "p6",
+      "heading": "Evidence retention",
+      "text": "Banks shall preserve audit evidence of fraud alerts, approvals, escalations, and reporting submissions for no less than 8 years."
+    },
+    {
+      "id": "p7",
+      "heading": "Ambiguous controls",
+      "text": "Banks should implement suitable technical and process controls to prevent delay in reporting suspicious transactions."
+    }
+  ]
+}
+

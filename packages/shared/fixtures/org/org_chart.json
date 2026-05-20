@@ -1,0 +1,29 @@
+{
+  "departments": [
+    {
+      "id": "dept_compliance",
+      "name": "Compliance",
+      "owner": "Ananya Rao",
+      "role": "Chief Compliance Officer"
+    },
+    {
+      "id": "dept_risk",
+      "name": "Risk Management",
+      "owner": "Vikram Sethi",
+      "role": "Chief Risk Officer"
+    },
+    {
+      "id": "dept_it",
+      "name": "IT & Cybersecurity",
+      "owner": "Maya Iyer",
+      "role": "Head IT"
+    },
+    {
+      "id": "dept_retail",
+      "name": "Retail Banking Operations",
+      "owner": "Rahul Menon",
+      "role": "Head Retail Ops"
+    }
+  ]
+}
+
